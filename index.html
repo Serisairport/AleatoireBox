@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Application Sûreté</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <h1>?? Application Sûreté</h1>
+
+  <section>
+    <h2>?? Livraisons</h2>
+    <textarea id="livraisonInput" rows="5" placeholder="Une livraison par ligne"></textarea>
+  </section>
+
+  <section>
+    <h2>?? Zones</h2>
+    <textarea id="zoneInput" rows="5" placeholder="Une zone par ligne"></textarea>
+  </section>
+
+  <button onclick="sauvegarderNoms()">Sauvegarder les noms</button>
+  <button onclick="genererTirage()">Générer la sélection</button>
+  <button onclick="exporterPDF()">Exporter en PDF</button>
+  <button onclick="exporterExcel()">Exporter en Excel</button>
+  <button onclick="sauvegarderFirebase()">Sauvegarder dans Firebase</button>
+
+  <h2>?? Résultat</h2>
+  <div id="resultat"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
